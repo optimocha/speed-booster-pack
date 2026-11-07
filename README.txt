@@ -103,7 +103,7 @@ All the time! We're always looking for new ways to get this plugin to a better s
 
 = 4.5.9.2 =
 
-*Release Date: 08 May 2026*
+*Release Date: 07 Nov 2026*
 
 * **Fixed**: Patched security vulnerability "Unauthenticated Stored XSS via comment author name" (CVE-2026-107771) - big thanks to Youcef Hamdani and Wordfence Intelligence!
 * **Updated**: Bumped instant.page version to 5.2.0.
